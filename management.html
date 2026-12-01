@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Placement Management System</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">
+        <span class="logo-icon">SP</span>
+        <span>Place<span class="blue">ment</span>
+            <small>STUDENT CAREER PORTAL</small>
+        </span>
+    </a>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#companies">Companies</a>
+        <a href="#jobs">Jobs</a>
+        <a href="#register">Register</a>
+    </nav>
+
+    <a href="#jobs" class="nav-btn">Explore Jobs ↗</a>
+</header>
+
+<section class="hero" id="dashboard">
+
+    <div class="hero-content">
+        <span class="eyebrow">YOUR CAREER STARTS HERE</span>
+
+        <h1>Find your future.<br>
+            <span>Build your career.</span>
+        </h1>
+
+        <p>
+            Connect your talent with exciting opportunities.
+            Get placement-ready and take your next big step.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#jobs" class="btn-primary">Explore Opportunities ↗</a>
+            <a href="#register" class="btn-secondary">Create Profile</a>
+        </div>
+
+        <div class="trust">
+            <div class="avatars">
+                <span>A</span><span>R</span><span>S</span><span>+</span>
+            </div>
+            <p><strong>Career opportunities</strong><br>
+            for ambitious students</p>
+        </div>
+    </div>
+
+    <div class="hero-art">
+        <div class="circle circle-one"></div>
+        <div class="circle circle-two"></div>
+
+        <div class="glass-card">
+            <div class="card-top">
+                PLACEMENT OVERVIEW
+                <span>● LIVE</span>
+            </div>
+
+            <h3>Your next chapter <span>↗</span></h3>
+
+            <div class="chart">
+                <div style="height:35%"></div>
+                <div style="height:52%"></div>
+                <div style="height:43%"></div>
+                <div style="height:68%"></div>
+                <div style="height:58%"></div>
+                <div style="height:82%"></div>
+                <div style="height:100%"></div>
+            </div>
+
+            <div class="chart-labels">
+                <span>START</span>
+                <span>GROW</span>
+                <span>SUCCEED</span>
+            </div>
+
+            <div class="offer">
+                <span class="offer-icon">✦</span>
+                <div>
+                    <strong>Opportunity awaits</strong>
+                    <small>Make your profile stand out</small>
+                </div>
+                <span class="arrow">→</span>
+            </div>
+        </div>
+
+        <div class="floating-tag">✧ Your dream job is closer</div>
+    </div>
+</section>
+
+<section class="stats">
+    <div><h2>500<span>+</span></h2><p>Students Registered</p></div>
+    <div><h2>35<span>+</span></h2><p>Partner Companies</p></div>
+    <div><h2>120<span>+</span></h2><p>Job Opportunities</p></div>
+    <div><h2>85<span>%</span></h2><p>Placement Support</p></div>
+</section>
+
+<section class="section" id="companies">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">OUR NETWORK</span>
+            <h2>Companies Hiring Talent</h2>
+        </div>
+        <p>Explore organizations looking for fresh minds and new ideas.</p>
+    </div>
+
+    <div class="company-grid">
+        <div class="company">
+            <div class="company-logo orange">T</div>
+            <div><h3>TechNova</h3><p>IT & Software</p></div>
+            <span class="hiring">Hiring</span>
+        </div>
+
+        <div class="company">
+            <div class="company-logo blue-bg">N</div>
+            <div><h3>NextGen Labs</h3><p>Technology</p></div>
+            <span class="hiring">Hiring</span>
+        </div>
+
+        <div class="company">
+            <div class="company-logo green">A</div>
+            <div><h3>Analytics Co.</h3><p>Data & AI</p></div>
+            <span class="hiring">Hiring</span>
+        </div>
+
+        <div class="company">
+            <div class="company-logo purple">F</div>
+            <div><h3>FinEdge</h3><p>Finance</p></div>
+            <span class="hiring">Hiring</span>
+        </div>
+    </div>
+</section>
+
+<section class="section jobs-section" id="jobs">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">CAREER OPPORTUNITIES</span>
+            <h2>Featured Openings</h2>
+        </div>
+        <p>Find a role that matches your skills and ambition.</p>
+    </div>
+
+    <div class="job-grid">
+
+        <div class="job-card">
+            <div class="job-top">
+                <div class="company-logo orange">T</div>
+                <span class="job-tag">Full Time</span>
+            </div>
+            <h3>Junior Web Developer</h3>
+            <p>TechNova · Jaipur / Hybrid</p>
+            <div class="job-info">
+                <span>Fresher</span><strong>₹3–5 LPA</strong>
+            </div>
+            <button onclick="applyJob('Junior Web Developer')">Apply Now ↗</button>
+        </div>
+
+        <div class="job-card">
+            <div class="job-top">
+                <div class="company-logo green">A</div>
+                <span class="job-tag">Internship</span>
+            </div>
+            <h3>Data Analyst Intern</h3>
+            <p>Analytics Co. · Remote</p>
+            <div class="job-info">
+                <span>Student</span><strong>₹10k–15k/mo</strong>
+            </div>
+            <button onclick="applyJob('Data Analyst Intern')">Apply Now ↗</button>
+        </div>
+
+        <div class="job-card">
+            <div class="job-top">
+                <div class="company-logo blue-bg">N</div>
+                <span class="job-tag">Full Time</span>
+            </div>
+            <h3>Software Trainee</h3>
+            <p>NextGen Labs · Jaipur</p>
+            <div class="job-info">
+                <span>Fresher</span><strong>₹3–4 LPA</strong>
+            </div>
+            <button onclick="applyJob('Software Trainee')">Apply Now ↗</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="section register-section" id="register">
+
+    <div class="register-content">
+        <span class="eyebrow">GET STARTED</span>
+        <h2>Ready to take<br>the next step?</h2>
+
+        <p>
+            Create your student profile and start exploring
+            opportunities. Your career journey begins here.
+        </p>
+
+        <div class="check">✓ Student-friendly placement portal</div>
+        <div class="check">✓ Discover jobs and internships</div>
+        <div class="check">✓ Track your applications</div>
+    </div>
+
+    <form id="studentForm">
+        <h3>Create Your Student Profile</h3>
+        <p class="form-note">Enter your details to register.</p>
+
+        <label>Full Name
+            <input type="text" name="name"
+                   placeholder="Enter your full name" required>
+        </label>
+
+        <label>Email Address
+            <input type="email" name="email"
+                   placeholder="you@example.com" required>
+        </label>
+
+        <div class="form-row">
+            <label>Course
+                <input type="text" name="course"
+                       placeholder="e.g. BCA" required>
+            </label>
+
+            <label>Graduation Year
+                <select name="year" required>
+                    <option value="">Select year</option>
+                    <option>2027</option>
+                    <option>2028</option>
+                    <option>2029</option>
+                    <option>2030</option>
+                </select>
+            </label>
+        </div>
+
+        <button type="submit" class="submit-btn">
+            Register as Student ↗
+        </button>
+
+        <p id="message"></p>
+    </form>
+</section>
+
+<footer>
+    <div class="footer-brand">Student Placement Management System</div>
+    <p>Academic Project Demo · 2026</p>
+    <a href="#dashboard">Back to Top ↑</a>
+</footer>
+
+<script src="placement.js"></script>
+</body>
+</html>
